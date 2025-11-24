@@ -1,0 +1,14 @@
+D:\Студенты\sisarp\obj\Debug\net9.0\sisarp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Студенты\sisarp\obj\Debug\net9.0\sisarp.AssemblyInfoInputs.cache
+D:\Студенты\sisarp\obj\Debug\net9.0\sisarp.AssemblyInfo.cs
+D:\Студенты\sisarp\obj\Debug\net9.0\sisarp.csproj.CoreCompileInputs.cache
+D:\Студенты\sisarp\bin\Debug\net9.0\sisarp.exe
+D:\Студенты\sisarp\bin\Debug\net9.0\sisarp.deps.json
+D:\Студенты\sisarp\bin\Debug\net9.0\sisarp.runtimeconfig.json
+D:\Студенты\sisarp\bin\Debug\net9.0\sisarp.dll
+D:\Студенты\sisarp\bin\Debug\net9.0\sisarp.pdb
+D:\Студенты\sisarp\obj\Debug\net9.0\sisarp.dll
+D:\Студенты\sisarp\obj\Debug\net9.0\refint\sisarp.dll
+D:\Студенты\sisarp\obj\Debug\net9.0\sisarp.pdb
+D:\Студенты\sisarp\obj\Debug\net9.0\sisarp.genruntimeconfig.cache
+D:\Студенты\sisarp\obj\Debug\net9.0\ref\sisarp.dll
